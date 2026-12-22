@@ -96,30 +96,31 @@ These are analysis questions, not automatic conclusions about a student's abilit
 
 ## ![🖼️ Dashboard Gallery](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20Dashboard%20Gallery-D83EAA?style=for-the-badge)
 
-### 1. Student Performance Overview
-![Student Performance Overview](images/01_student_performance_overview.webp)
+### 1. Welcome and Navigation Page
+<img width="1145" height="647" alt="Screenshot 2026-12-22 115231" src="https://github.com/user-attachments/assets/6b4987b5-6fc7-42e7-b65a-d570d265b10e" />
+
+**What it shows:** A designed landing page with project title, brief purpose statement, and navigation buttons for Overview and Student Profile.
+
+### 2. Student Performance Overview
+<img width="1257" height="706" alt="image" src="https://github.com/user-attachments/assets/6d7d0f41-fa6d-48b4-b623-a0550c0ed5bb" />
 
 **What it shows:** Filter controls for Section, Class, Subject, and Term; summary cards; subject/class score percentage; score percentage by term; and a student-level table.
 
-### 2. Student Profile Page
-![Student Profile Page](images/02_student_profile_page.webp)
+### 3. Student Profile Page
+<img width="1273" height="712" alt="Screenshot 2026-12-22 120716" src="https://github.com/user-attachments/assets/35d86890-88a2-46a8-a31b-e3e3b00ecd57" />
 
 **What it shows:** Student ID, name, class, section, gender, average score, attendance, behavior count, performance category, behavior records, term/subject score visual, and an attendance gauge.
 
-### 3. Tooltip / Supporting Detail Page
-![Tooltip Page](images/03_tooltip_page.webp)
+### 4. Tooltip / Supporting Detail Page
+<img width="532" height="402" alt="Screenshot 2026-12-22 120523" src="https://github.com/user-attachments/assets/09cc688d-6297-4317-b523-edea7567b263" />
 
 **What it shows:** Subject score percentage bars and an attendance card in a compact view. This page can be used as a tooltip or supporting report view if configured that way in Power BI.
 
-### 4. Overview Dashboard – Alternate Layout Screenshot
-![Overview Dashboard Alternate](images/04_overview_dashboard_view.webp)
+### 5. Overview Dashboard – Alternate Layout Screenshot
+<img width="1575" height="720" alt="Screenshot 2026-12-22 120814" src="https://github.com/user-attachments/assets/2d135d45-6b37-4b7a-8045-a10972c05b43" />
+
 
 **What it shows:** A wider overview composition with the navigation panel, filter row, KPI cards, subject chart, term trend, and detailed student table.
-
-### 5. Welcome and Navigation Page
-![Project Welcome Page](images/05_project_welcome_page.webp)
-
-**What it shows:** A designed landing page with project title, brief purpose statement, and navigation buttons for Overview and Student Profile.
 
 ---
 
