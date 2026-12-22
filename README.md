@@ -406,10 +406,7 @@ A typical Power BI data preparation workflow for this project may include the fo
 
 Add your Power BI Model View screenshot here:
 
-![Power BI Data Model](images/data_model_placeholder.png)
-
-> [!TIP]
-> Replace `images/data_model_placeholder.png` with your actual Model View screenshot.
+<img width="767" height="647" alt="image" src="https://github.com/user-attachments/assets/6c2b38e1-05d8-429e-b265-c4d51c8dad0b" />
 
 ### Model documentation
 The exact model tables and relationships must be described from the real PBIX Model View. Do not assume a relationship just because two tables contain a StudentID column.
