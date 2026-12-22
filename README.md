@@ -21,7 +21,7 @@
 3. [Business and Academic Questions](#-business-and-academic-questions)
 4. [Dashboard Gallery](#-dashboard-gallery)
 5. [Dashboard Page Details](#-dashboard-page-details)
-6. [KPI Dictionary](#-kpi-dictionary)
+6. [KPI Dictionary](#-kpi-dictionary) 
 7. [Visuals and How to Read Them](#-visuals-and-how-to-read-them)
 8. [Filters and Interactivity](#-filters-and-interactivity)
 9. [Data and Dataset](#-data-and-dataset)
