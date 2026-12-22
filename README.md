@@ -345,7 +345,7 @@ The report appears to use student, academic performance, attendance, and behavio
 
 Add your CSV preview screenshot here:
 
-![CSV Dataset Screenshot](images/csv_dataset_placeholder.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5cf0c38f-c90b-46d9-97ef-3303e7eb4be9" />
 
 > [!TIP]
 > Replace `images/csv_dataset_placeholder.png` with your actual CSV screenshot filename. The README image will display once the file is added to the repository.
